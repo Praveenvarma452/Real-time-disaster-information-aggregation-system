@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Disaster Aggregation Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="details.js" defer></script>
+</head>
+<body>
+    <div class="dashboard">
+        <header class="header">
+            <h1>🌐 Disaster Aggregation Dashboard</h1>
+            <p>Track and analyze real-time disaster-related data effortlessly.</p>
+        </header>
+        <main class="grid-container">
+            <!-- Location Information -->
+            <section class="card location-card">
+                <h2>📍 Location Information</h2>
+                <div id="placeName" class="place-name"></div>
+            </section>
+            <!-- Map -->
+            <section class="card map-card">
+                <h2>🗺️ Location Map</h2>
+                <div id="map" class="map"></div>
+            </section>
+            <!-- Weather Data -->
+            <section class="card weather-card">
+                <h2>🌤️ Weather Data (3 Days)</h2>
+                <div id="weatherData" class="data-container"></div>
+            </section>
+            <!-- Disaster Risk -->
+            <section class="card risk-card">
+                <h2>📊 Disaster Risk Prediction</h2>
+                <div id="riskData" class="data-container"></div>
+                <canvas id="riskChart" class="chart"></canvas>
+            </section>
+            <!-- Earthquake Data -->
+            <section class="card earthquake-card">
+                <h2>🌍 Earthquake Data</h2>
+                <div id="earthquakeData" class="data-container"></div>
+            </section>
+            <!-- Elevation Data -->
+            <section class="card elevation-card">
+                <h2>🏔️ Elevation Data</h2>
+                <div id="elevationData" class="data-container"></div>
+            </section>
+        </main>
+        <footer class="footer">
+            <p>Real-Time Disaster Information Aggregation Software | NDRF, MHA</p>
+        </footer>
+    </div>
+</body>
+</html>
